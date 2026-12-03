@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="google-site-verification" content="KOGA30MLEuEXtdPKcnRgpShu8Vw_1YawNMFOgEH8-B8">
+  <title>youtube-contents-publisher | YouTube 영상 게시 도구</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: #253044;
+      background: #f5f7fa;
+      line-height: 1.7;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    .shell { width: min(760px, calc(100% - 32px)); margin: 0 auto; }
+    header { padding: 68px 0 28px; }
+    main { padding-bottom: 56px; }
+    footer {
+      border-top: 1px solid #d9e0ea;
+      padding: 20px 0 48px;
+      color: #647084;
+      font-size: 0.9rem;
+    }
+    .eyebrow {
+      margin: 0 0 12px;
+      color: #4259b8;
+      font-size: 0.82rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+    h1, h2 { color: #141b2d; line-height: 1.25; }
+    h1 { margin: 0 0 18px; font-size: clamp(2rem, 6vw, 3.2rem); letter-spacing: -0.03em; }
+    h2 { margin: 0 0 14px; font-size: 1.3rem; }
+    p { margin: 0 0 16px; }
+    .lead { color: #4f5d72; font-size: 1.12rem; }
+    .effective { color: #647084; font-size: 0.92rem; }
+    .panel {
+      margin-top: 18px;
+      padding: 24px;
+      background: #fff;
+      border: 1px solid #e0e6ee;
+      border-radius: 14px;
+    }
+    ul, ol { margin: 0; padding-left: 1.3rem; }
+    li + li { margin-top: 8px; }
+    nav { display: flex; flex-wrap: wrap; gap: 12px 20px; margin-top: 22px; }
+    a { color: #344ba8; }
+    a:focus-visible { outline: 3px solid #aab6ff; outline-offset: 3px; }
+  </style>
+</head>
+<body>
+  <header class="shell">
+    <p class="eyebrow">Google OAuth 앱</p>
+    <h1>youtube-contents-publisher</h1>
+    <p class="lead">사용자가 권한을 가진 YouTube 채널에 검증된 영상을 게시할 수 있도록 돕는 개인용 데스크톱 로컬 도구입니다.</p>
+    <p class="effective">정책 기준일: <time datetime="2026-12-03">2026년 12월 3일</time></p>
+  </header>
+
+  <main class="shell">
+    <section class="panel" aria-labelledby="purpose-heading">
+      <h2 id="purpose-heading">앱 소개</h2>
+      <p>youtube-contents-publisher는 Google OAuth로 연결한 사용자의 지시에 따라 YouTube Data API를 호출합니다. 업로드할 영상과 게시 메타데이터를 먼저 확인하고, 사용자가 선택한 공개 범위와 게시 시각을 적용하는 데 사용합니다.</p>
+    </section>
+
+    <section class="panel" aria-labelledby="features-heading">
+      <h2 id="features-heading">현재 제공 기능</h2>
+      <ul>
+        <li>영상 파일과 게시 메타데이터의 사전 검사</li>
+        <li>영상을 비공개 상태로 업로드</li>
+        <li>YouTube 처리 상태와 처리 결과 확인</li>
+        <li>비공개, 일부 공개, 공개 등 공개 범위 지정</li>
+        <li>예약 게시 시각 지정</li>
+        <li>처리가 완료된 영상의 썸네일 설정</li>
+      </ul>
+    </section>
+
+    <section class="panel" aria-labelledby="use-heading">
+      <h2 id="use-heading">사용 방식</h2>
+      <ol>
+        <li>Google 계정으로 OAuth 동의를 진행합니다.</li>
+        <li>사용자가 권한을 가진 채널과 게시할 영상의 상태를 확인합니다.</li>
+        <li>게시 범위와 예약 시각을 지정한 뒤 실행합니다.</li>
+        <li>업로드 및 처리 결과를 확인하고 필요한 경우 공개 범위나 썸네일을 변경합니다.</li>
+      </ol>
+      <p>이 도구는 개인용 로컬 프로그램이며, 웹 서버에서 계정 가입을 받거나 게시 작업을 대신 실행하는 서비스가 아닙니다.</p>
+    </section>
+
+    <section class="panel" aria-labelledby="control-heading">
+      <h2 id="control-heading">데이터와 사용자 통제</h2>
+      <p>OAuth 정보, 채널·영상 식별자, 게시 메타데이터, 업로드 상태, 로컬 미디어 사본은 사용자의 컴퓨터에 있는 보호된 비공개 파일로 관리합니다. 운영자는 별도 백엔드나 중앙 데이터베이스에 이 정보를 저장하지 않습니다.</p>
+      <p>Google 계정의 연결 권한은 사용자가 철회할 수 있으며, 로컬 파일과 YouTube에 업로드된 영상도 사용자가 각각 관리합니다.</p>
+    </section>
+
+    <section class="panel" aria-labelledby="policy-heading">
+      <h2 id="policy-heading">정책 문서와 문의</h2>
+      <p>데이터 처리와 이용 조건은 다음 문서에서 확인할 수 있습니다. 개인정보 처리에 관한 문의는 <a href="mailto:bluuminn@gmail.com">bluuminn@gmail.com</a>으로 보내 주십시오.</p>
+      <nav aria-label="문서 이동">
+        <a href="./privacy.html">개인정보처리방침</a>
+        <a href="./terms.html">약관</a>
+      </nav>
+    </section>
+  </main>
+
+  <footer class="shell">
+    <p>youtube-contents-publisher · 개인용 데스크톱 로컬 도구</p>
+    <p><a href="./privacy.html">개인정보처리방침</a> · <a href="./terms.html">약관</a> · <a href="mailto:bluuminn@gmail.com">문의</a></p>
+  </footer>
+</body>
+</html>

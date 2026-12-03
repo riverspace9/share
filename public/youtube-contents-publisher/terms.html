@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>youtube-contents-publisher | 약관</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: #253044;
+      background: #f5f7fa;
+      line-height: 1.7;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    .shell { width: min(760px, calc(100% - 32px)); margin: 0 auto; }
+    header { padding: 68px 0 28px; }
+    main { padding-bottom: 56px; }
+    footer {
+      border-top: 1px solid #d9e0ea;
+      padding: 20px 0 48px;
+      color: #647084;
+      font-size: 0.9rem;
+    }
+    .eyebrow {
+      margin: 0 0 12px;
+      color: #4259b8;
+      font-size: 0.82rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+    h1, h2 { color: #141b2d; line-height: 1.25; }
+    h1 { margin: 0 0 18px; font-size: clamp(2rem, 6vw, 3.2rem); letter-spacing: -0.03em; }
+    h2 { margin: 0 0 14px; font-size: 1.3rem; }
+    p { margin: 0 0 16px; }
+    .lead { color: #4f5d72; font-size: 1.12rem; }
+    .effective { color: #647084; font-size: 0.92rem; }
+    .panel {
+      margin-top: 18px;
+      padding: 24px;
+      background: #fff;
+      border: 1px solid #e0e6ee;
+      border-radius: 14px;
+    }
+    ul { margin: 0; padding-left: 1.3rem; }
+    li + li { margin-top: 8px; }
+    nav { display: flex; flex-wrap: wrap; gap: 12px 20px; margin-top: 22px; }
+    a { color: #344ba8; }
+    a:focus-visible { outline: 3px solid #aab6ff; outline-offset: 3px; }
+  </style>
+</head>
+<body>
+  <header class="shell">
+    <p class="eyebrow">youtube-contents-publisher</p>
+    <h1>약관</h1>
+    <p class="lead">youtube-contents-publisher를 이용할 때의 기능 범위, 사용자 책임, 외부 서비스 조건을 안내합니다.</p>
+    <p class="effective">효력일: <time datetime="2026-12-03">2026년 12월 3일</time></p>
+  </header>
+
+  <main class="shell">
+    <section class="panel" aria-labelledby="service-heading">
+      <h2 id="service-heading">도구의 성격과 범위</h2>
+      <p>youtube-contents-publisher는 사용자의 컴퓨터에서 YouTube Data API를 호출하는 개인용 데스크톱 로컬 도구입니다. 영상과 메타데이터의 사전 검사, 비공개 업로드, 처리 상태 확인, 공개 범위 지정, 예약 게시, 처리 완료 후 썸네일 설정을 지원합니다.</p>
+      <p>Google 계정 상태, API 할당량, YouTube 처리 결과와 정책에 따라 사용 가능한 기능과 결과가 달라질 수 있습니다.</p>
+    </section>
+
+    <section class="panel" aria-labelledby="rights-heading">
+      <h2 id="rights-heading">계정과 콘텐츠에 관한 책임</h2>
+      <p>사용자는 자신이 권한을 가진 Google 계정과 YouTube 채널만 연결해야 합니다. 업로드하는 영상과 메타데이터를 사용할 권리와 필요한 동의를 확보하고, 공개 대상·공개 범위·예약 시각을 실행 전에 확인해야 합니다.</p>
+      <p>youtube-contents-publisher는 콘텐츠의 소유권을 이전하지 않습니다. 사용자는 자신의 계정과 콘텐츠에 대한 통제권을 유지하며, YouTube에서 게시 결과와 공개 상태를 확인할 책임이 있습니다.</p>
+    </section>
+
+    <section class="panel" aria-labelledby="external-heading">
+      <h2 id="external-heading">Google 및 YouTube 조건</h2>
+      <p>도구 이용에는 <a href="https://www.youtube.com/t/terms">YouTube 서비스 약관</a>과 <a href="https://developers.google.com/youtube/terms/api-services-terms-of-service">YouTube API 서비스 이용약관</a> 및 관련 정책이 적용됩니다. 이 도구를 이용하면 YouTube 서비스 약관의 적용에 동의합니다. Google OAuth 사용에는 Google 계정의 약관과 정책이 적용됩니다.</p>
+      <p>사용자는 위 약관과 정책을 확인하고 준수해야 합니다. 외부 서비스의 변경이나 제한으로 인해 도구의 동작이 달라질 수 있습니다.</p>
+    </section>
+
+    <section class="panel" aria-labelledby="no-guarantee-heading">
+      <h2 id="no-guarantee-heading">결과와 제공 범위</h2>
+      <p>youtube-contents-publisher는 계정 승인, API 호출, 업로드, 처리, 공개 범위 변경, 예약 게시, 썸네일 설정의 성공이나 계속적인 이용 가능성을 보장하지 않습니다. 영상의 공개 결과, 조회수, 수익화 결과도 보장하지 않습니다.</p>
+      <p>OAuth 권한이 영구적으로 유지되거나 외부 서비스의 오류·할당량·정책 제한이 발생하지 않는다고 보장하지 않습니다.</p>
+    </section>
+
+    <section class="panel" aria-labelledby="control-heading">
+      <h2 id="control-heading">권한 철회와 데이터 관리</h2>
+      <p>사용자는 <a href="https://security.google.com/settings/security/permissions">Google 계정의 연결된 앱 관리</a>에서 youtube-contents-publisher의 권한을 철회할 수 있습니다. 사용자의 컴퓨터에 저장된 OAuth 정보, 게시 상태, 업로드 재개 정보, 미디어 사본은 해당 로컬 파일을 직접 삭제하여 관리합니다.</p>
+      <p>YouTube에 이미 업로드된 영상과 YouTube에 전송된 데이터는 YouTube에서 별도로 관리하거나 삭제해야 합니다.</p>
+    </section>
+
+    <section class="panel" aria-labelledby="contact-heading">
+      <h2 id="contact-heading">문의</h2>
+      <p>이용 조건과 데이터 처리에 관한 문의는 <a href="mailto:bluuminn@gmail.com">bluuminn@gmail.com</a>으로 보내 주십시오.</p>
+      <nav aria-label="문서 이동">
+        <a href="./index.html">홈페이지</a>
+        <a href="./privacy.html">개인정보처리방침</a>
+      </nav>
+    </section>
+  </main>
+
+  <footer class="shell">
+    <p>youtube-contents-publisher · 효력일 2026년 12월 3일</p>
+    <p><a href="./index.html">홈페이지</a> · <a href="./privacy.html">개인정보처리방침</a> · <a href="mailto:bluuminn@gmail.com">문의</a></p>
+  </footer>
+</body>
+</html>
